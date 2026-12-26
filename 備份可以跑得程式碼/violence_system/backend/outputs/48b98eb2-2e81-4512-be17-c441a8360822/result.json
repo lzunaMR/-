@@ -1,0 +1,26 @@
+{
+  "job_id": "48b98eb2-2e81-4512-be17-c441a8360822",
+  "dataset": "rlvs",
+  "visual_model": "siamese_i3d",
+  "final_score": 5.912574268932295e-09,
+  "final_label": "NonViolence",
+  "alert_level": "NORMAL",
+  "branch_scores": {
+    "visual": 5.912574268932295e-09,
+    "stgcn": null,
+    "crowd": null,
+    "weapon": null
+  },
+  "weights_used": {
+    "visual": 1.0
+  },
+  "thresholds": {
+    "warn": 0.75,
+    "alarm": 0.8,
+    "score": 0.9714376375021154,
+    "f1_at_warn": 0.9581993569131833,
+    "recall_at_warn": 0.9802631578947368,
+    "precision_at_warn": 0.9371069182389937
+  },
+  "yolo_info": {}
+}

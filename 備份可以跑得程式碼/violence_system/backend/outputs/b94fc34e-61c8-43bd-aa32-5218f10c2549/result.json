@@ -1,0 +1,66 @@
+{
+  "job_id": "b94fc34e-61c8-43bd-aa32-5218f10c2549",
+  "dataset": "rlvs",
+  "visual_model": "3dcnn",
+  "final_score": 0.0895707361896833,
+  "final_label": "NonViolence",
+  "alert_level": "NORMAL",
+  "branch_scores": {
+    "visual": 0.027482254430651665,
+    "stgcn": null,
+    "crowd": 0.1,
+    "weapon": 0.8137739896774292
+  },
+  "weights_used": {
+    "visual": 0.7999999999999999,
+    "crowd": 0.13333333333333333,
+    "weapon": 0.06666666666666667
+  },
+  "thresholds": {
+    "warn": 0.75,
+    "alarm": 0.8,
+    "score": 0.9714376375021154,
+    "f1_at_warn": 0.9581993569131833,
+    "recall_at_warn": 0.9802631578947368,
+    "precision_at_warn": 0.9371069182389937
+  },
+  "yolo_info": {
+    "people": {
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "avg": 0.8125,
+      "max": 2.0,
+      "slope": -0.07499999999999998,
+      "increase": -1.0,
+      "risk": 0.1
+    },
+    "weapon": {
+      "prompts": [
+        "gun",
+        "pistol",
+        "rifle",
+        "knife",
+        "weapon"
+      ],
+      "max_conf": 0.8137739896774292,
+      "hit": true,
+      "risk": 0.8137739896774292
+    }
+  }
+}

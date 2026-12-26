@@ -1,0 +1,56 @@
+{
+  "dataset_name": "ucf",
+  "lmdb_root": "C:\\UCF_SKELETON_LMDB",
+  "best_epoch": 2,
+  "best_val_f1": 0.6646153846153846,
+  "device": "cuda:0",
+  "model_num_person": 10,
+  "train_loss_best": 0.7069331137573018,
+  "train_metrics_best": {
+    "acc": 0.5330882352941176,
+    "precision": 0.5184577522559475,
+    "recall": 0.9294117647058824,
+    "f1": 0.6656134807793576,
+    "tp": 632,
+    "fp": 587,
+    "tn": 93,
+    "fn": 48,
+    "n": 1360
+  },
+  "val_loss_best": 0.7296882239072132,
+  "val_metrics_best": {
+    "acc": 0.540084388185654,
+    "precision": 0.5192307692307693,
+    "recall": 0.9230769230769231,
+    "f1": 0.6646153846153846,
+    "tp": 108,
+    "fp": 100,
+    "tn": 20,
+    "fn": 9,
+    "n": 237
+  },
+  "test_loss_best": 0.6962015254744168,
+  "test_metrics_best": {
+    "acc": 0.5241379310344828,
+    "precision": 0.5038461538461538,
+    "recall": 0.9357142857142857,
+    "f1": 0.655,
+    "tp": 131,
+    "fp": 129,
+    "tn": 21,
+    "fn": 9,
+    "n": 290
+  },
+  "val_auprc_best": 0.5479339361190796,
+  "test_auprc_best": 0.5124428868293762,
+  "plots": [
+    "loss_curve.png",
+    "acc_curve.png",
+    "f1_curve.png",
+    "auprc_curve.png",
+    "pr_curve_val.png",
+    "pr_curve_test.png",
+    "confusion_matrix_val.png",
+    "confusion_matrix_test.png"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "DATASET_NAME": "rlvs",
+  "DATASETS": {
+    "rlvs": {
+      "LMDB_ROOT": "C:\\RLVS_SKELETON_LMDB"
+    },
+    "rwf2000": {
+      "LMDB_ROOT": "C:\\RWF_SKELETON_LMDB"
+    },
+    "ucf": {
+      "LMDB_ROOT": "C:\\UCF_SKELETON_LMDB"
+    }
+  },
+  "TRAIN": {
+    "BATCH_SIZE": 16,
+    "NUM_EPOCHS": 160,
+    "LR": 0.00015,
+    "WEIGHT_DECAY": 0.0003,
+    "NUM_WORKERS": 4,
+    "SEED": 2025,
+    "DEVICE": "cuda:0",
+    "PRINT_FREQ": 20,
+    "EARLY_STOP_PATIENCE": 25,
+    "GRAD_CLIP_NORM": 5.0
+  },
+  "MODEL": {
+    "IN_CHANNELS": 3,
+    "NUM_CLASSES": 2,
+    "NUM_PERSON": 10,
+    "DROPOUT": 0.65
+  },
+  "OUT_DIR": ".\\runs_stgcn_rlvs",
+  "RUN_NAME": "",
+  "CALC_VAL_AUPRC_EACH_EPOCH": true
+}

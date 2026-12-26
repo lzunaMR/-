@@ -1,0 +1,7 @@
+# 第三方 OpenPose 原始碼與編譯產物（約 1.2GB，含 >100MB 檔案，GitHub 無法存放）
+openpose_src/
+# Python 快取
+__pycache__/
+*.pyc
+# 環境變數 / 金鑰
+.env
