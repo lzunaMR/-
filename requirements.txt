@@ -1,0 +1,11 @@
+# 從程式碼 import 推測的相依套件（當時環境：Python 3.12 + CUDA）
+torch
+torchvision
+numpy
+opencv-contrib-python   # TV-L1 光流需要 contrib 版
+lmdb
+scikit-learn
+matplotlib
+tqdm
+ultralytics             # YOLOv8 / YOLO-World
+httpx                   # LINE 推播
